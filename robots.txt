@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://ranked-skills.pages.dev/sitemap.xml
